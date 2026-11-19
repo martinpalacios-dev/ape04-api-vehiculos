@@ -35,3 +35,6 @@ build/
 ### Secretos locales (no subir)
 src/main/resources/application-local.properties
 .env
+
+### NGINX: secreto local (no subir)
+nginx/auth_cliente.conf

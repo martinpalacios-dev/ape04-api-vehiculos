@@ -1,0 +1,7 @@
+# Copia este archivo como auth_cliente.conf (NO se sube a Git) y reemplaza el valor.
+# Valor = base64("<app.security.client-id>:<app.security.client-secret>")
+#   echo -n "CLIENT_ID:CLIENT_SECRET" | base64
+map $uri $authorization_hacia_backend {
+    default       $http_authorization;
+    /oauth/token  "Basic COLOCA_BASE64_DEL_CLIENTE";
+}
