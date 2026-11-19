@@ -1,0 +1,9 @@
+# Copia este archivo como application-local.properties y completa los valores.
+# application-local.properties NO se sube a Git.
+app.security.jwt-secret=COLOCA_UNA_CLAVE_DE_AL_MENOS_32_CARACTERES
+app.security.client-secret=COLOCA_EL_SECRETO_DEL_CLIENTE
+app.security.ventas-key=COLOCA_UNA_CLAVE_DE_AL_MENOS_32_CARACTERES
+servicios.notificaciones.key=COLOCA_LA_MISMA_CLAVE_DEL_SERVICIO_DE_NOTIFICACIONES
+app.bootstrap.user=COLOCA_USUARIO
+app.bootstrap.password=COLOCA_CONTRASENA
+app.bootstrap.role=ADMIN
